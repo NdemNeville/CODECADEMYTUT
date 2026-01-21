@@ -1,0 +1,120 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+
+ .box {
+      background-color: #f2f2f2;
+      border: 1px solid #ddd;
+      margin: 10px;
+      padding: 20px;
+      text-align: center;
+      width: calc(33.33% - 20px);
+      display: inline-block;
+      box-sizing: border-box;
+ }
+
+ .box a {
+    color: #337ab7;
+    text-decoration: none;
+}
+
+.menu-button {
+  display: inline-block;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.menu-button:hover {
+  background-color: #3e8e41;
+}
+
+.box a:hover {
+    color: #23527c;
+    text-decoration: underline;
+}
+
+.outer-box {
+  background-color: #FF0000;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 80%;
+  margin: 40px auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.outer-box h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.inner-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.inner-box {
+  background-color: none;
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: calc(33.33% - 20px);
+  margin: 10px;
+  text-align: center;
+}
+
+.inner-box h3 {
+  margin-top: 0;
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #3e8e41;
+}
+
+.center-text {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.drinks-list {
+    list-style: none;
+    padding: 0;
+}
+
+.drinks-list li {
+    margin-bottom: 20px;
+}
+
+.drinks-list h2 {
+    color: red;
+}
+
+.drinks-list img {
+    width: 100px;
+    height: 100; /* Maintain aspect ratio */
+   /* max-height: 100px;  Optional: set a max height */
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  background-color: #f0f0f0;
+}

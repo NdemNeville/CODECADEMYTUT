@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order list</title>
+</head>
+<body>
+<a href="{% url 'homepage' %}">⬅ Back</a>
+</br>
+<a href="{% url 'ordercreate' %}" title="Make Order" class="menu-button">New Order</a>
+{% for order in orders %}
+  <div>
+    <strong>{{ order.customer_name }}</strong> -
+    {{ order.get_status_display }}
+
+    <form method="post" action="{% url 'update_order_status' order.id %}">
+      {% csrf_token %}
+      <select name="status">
+        {% for key, value in order.STATUS_LIST %}
+          <option value="{{ key }}" {% if order.status == key %}selected{% endif %}>
+            {{ value }}
+          </option>
+        {% endfor %}
+      </select>
+      <button type="submit">Update</button>
+    </form>
+  </div>
+{% endfor %}
+</body>
+</html>

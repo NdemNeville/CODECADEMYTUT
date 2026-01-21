@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loggedout</title>
+    {% load static %}
+</head>
+    <!--<link rel="stylesheet" type="text/css" href="{% static 'restaurant/style.css' %}">-->
+<body>
+
+<div style="text-align: center; font-size: 18px;">
+    <p style="margin-bottom: 20px;">{{ status }}</p>
+    <p style="margin-top: 20px;"> You can <a href="{% url 'login' %}" class="btn" style="padding: 10ps 28px; border-radius: 5px; text-decoration: none;">Login Again</a></p>
+    <img style="width: 75vw; height: 100vh; object-fit: cover; margin: 0; padding: 0;" src="{% static 'restaurant/Menu.JPG' %}">
+</div>
+</body>
+</html>

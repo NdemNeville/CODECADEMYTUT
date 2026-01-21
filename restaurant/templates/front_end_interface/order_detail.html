@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Details</title>
+</head>
+{% block content %}
+<body>
+<p>
+<h1>Order details</h1>
+    <strong>Customer:</strong>
+    {{ order.customer_name }}
+</p>
+
+<p>
+    <strong>Menu Item:</strong>
+    {{ order.menu }}
+</p>
+
+<p>
+    <strong>Drinks:</strong>
+    {% if order.drinks %}
+        {{ order.drinks }}
+    {% else %}
+        None
+    {% endif %}
+</p>
+<p>
+    <strong>Status:</strong>
+    {{ order.get_status_display }}
+</p>
+
+
+{% if order.order_date %}
+<p>
+    <strong>Order Date:</strong>
+    {{ order.order_date }}
+</p>
+{% endif %}
+{% endblock %}
+<hr>
+
+<a href="{% url 'orderlist' %}">⬅ Back to Orders</a>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html"
+      xmlns="http://www.w3.org/1999/html">
+
+{% load static %}
+<head>
+<link rel="stylesheet" type="text/css" href="{% static 'restaurant/style.css' %}">
+<body style="background-color: none;">
+    <meta charset="UTF-8">
+    <title style="text-align: center;">Django Delight Restaurant</title>
+</head>
+
+    <img style="width: 150px; height: 150px; top: 100px; left; 100px;" src="{% static 'restaurant/Django Delight.jpg' %}" alt="Django Delight's logo">
+    <a title="logout" style="float: right;" href="{% url 'logout' %}"><button class="btn">Logout</button></a>
+    </br>
+    </br>
+    <h2 style="color: red; text-align: center;">Welcom to {{ name }} {{ user }}!</h2>
+
+    <img style="width: 100vw; height:50vw; object-fit: cover; text-align: center;" src="{% static 'restaurant/rest background.JPG' %}" alt="African Food">
+
+    <!--Container for sidebar-->
+    <div class="container">
+    <div class="sidebar">
+        <h2>Quick Navigation</h2>
+        <li><a href="{% url 'menulist' %}" title="View Menu" aria-label="View Menu">Menu</a></li>
+        <li><a href="{% url 'appointmentcreate' %}" title="Create Appointment">Take Appointment</a></li>
+        <li><a href="{% url 'ordercreate' %}" title="Create order">Fast Order</a> </li>
+        <li><a href="{% url 'contact' %}" title="Contact us">Contact Us</a></li>
+    </div>
+</div>
+<h3>Bite into the Best, at {{ name }}!</h3>
+
+<div class="container-grid">
+    <div class="column">
+        <p>At {{ name }}, we invite you to savor the flavor and indulge in the experience.
+            Join us for a culinary journey that will delight your senses, and make unforgettable memories with us</p>
+        <p> Looking for the best dining experience in town? Bite into the best at {{ name }} and discover why we're the top choice for foodies.
+            Experience the Flavorful World of African Cuisins at {{ name }} where flavor meets passion </p>
+        <p>Delicious food, with cozy atmosphere</p>
+    </div>
+    <div class="column">
+        <h3 style="color: red; text-align: center;">Taste the Difference, Feel the Delight</h3>
+        <p> At {{ name }}, we're passionate about serving dishes that will make you feel delighted. Taste the difference and experience the magic.
+            Come taste the difference at {{ name }} where customer satisfaction is our TOP PRIORITY.
+            Taste the difference, feel the delight, and let us take you on a culinary adventure.</p>
+    </div>
+</div>
+
+<div class="outer-box">
+    <h2>Explore our features</h2>
+    <div class="inner-boxes">
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial;">Menu management</p>
+            <a href="{% url 'menulist' %}" title="View menu" class="menu-button">
+                <img style="width: 200px; height:200px;" src="{% static 'restaurant/Food Menu.jpeg' %}" alt="Menu"></a>
+        </div>
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial;">Bar and Drinks</p>
+            <a href="{% url 'barlist' %}" title="Visit our bar" class="menu-button">
+                <img style="width: 200px; height:200px;" src="{% static 'restaurant/Bar.jpg' %}" alt="Bar and Drinks"></a>
+        </div>
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial;">Appointments</p>
+            <a href="{% url 'appointmentlist' %}" title="View Appointments" class="menu-button">
+                <img style="width: 200px; height: 200px" src="{% static 'restaurant/Appointment.jpg' %}" alt="View Appointments"></a>
+        </div>
+
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial;">Order</p>
+            <a href="{% url 'orderlist' %}" title="View orders" class="menu-button">
+                <img style="width: 200px; height: 200px" src="{% static 'restaurant/Appointment.jpg' %}" alt="View Appointments"></a>
+        </div>
+
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial;">Ingredients</p>
+            <a href="{% url 'ingredientlist' %}" title="View Ingredients" class="menu-button">
+                <img style="width: 200px; height: 200px;" src="{% static 'restaurant/ingredient.jpg' %}" alt="View Ingredients"></a>
+        </div>
+
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial">Purchases (Admin only)</p>
+            <a href="{% url 'purchaselist' %}" title="View Purchases" class="menu-button">
+                <img style="width: 200px; height: 200px;" src="{% static 'restaurant/purchase.jpg' %}" alt="Views Purchase"></a>
+        </div>
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial">Financial Report (Admin only)</p>
+            <a href="{% url 'financialreport' %}" title="View report" class="menu-button">
+                <img style="width:200px; height: 200px;" src="{% static 'restaurant/financial report.jpg' %}" alt="View Report"></a>
+        </div>
+
+        <div class="inner-box">
+            <p style="font-size: 20px; font-weight: bold; font-family: Arial">Customers (Admin only)</p>
+            <a href="{% url 'customerlist' %}" title="customers" class="menu-button">
+                <img style="width: 250px; height: 200px;" src="{% static 'restaurant/customers.jpeg' %}" alt="View Customers"></a>
+        </div>
+    </div>
+</div>
+
+</thead>
+
+</br>
+</br>
+
+    <h4 style="text-align: center; font-size: 17;">Limited time offer: Get 10% OFF your fist order!</h4>
+    <h4 style="text-align: center; font-size: 17;">Join our loyalty programs and earn rewards</h4>
+    <h4 style="text-align: center; font-size: 17;">Book your table first and enjoy a complimentary dessert</h4>
+
+<p style="text-align: center; font-size:24;"> Try our signature dish, <span style="color: red;">ACHU</span> and make yourself feel AT HOME</p>
+</body>
+</html>

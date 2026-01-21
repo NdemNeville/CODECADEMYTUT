@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+{% load static %}
+</head>
+<body>
+    <h3 style="text-align: center; color: red;">Get in Touch with {{ name }} {{ user }}</h3>
+        <p>We'd love to hear from you! Whether you're looking to make a reservation, have a question about our menu, or just want to say hello, we're here to help.</p>
+        <img style="background-image: url('{% static 'restaurant/purchase.jpg' %}');" background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <h4 style="text-align: center; color: red;">Contact Information</h4>
+        <p>Address: 456 Avenue du Président Ahidjo, Yaoundé, Cameroon </br>
+            Phone: +237 00000000 (Mon - Sat, 8am - 6pm)</br>
+            Email: info@nelcom.cm</br>
+    <h3>Hours:</h3>
+        Monday - Thursday: 11am - 10pm</br>
+        Friday - Saturday: 11am - 11pm</br>
+        Sunday: 10am - 9pm</br>
+
+    <h3>Contact Form</h3>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Send message</button>
+        </form>
+Follow Us
+Stay up-to-date with the latest news, promotions, and behind-the-scenes peeks into life at Bistro Bliss.
+Facebook: @bistroblissyaounde
+Instagram: @bistrobliss_yaounde
+Twitter: @bistroblisscm
+Find Us
+Get directions to Bistro Bliss and plan your visit.
+[Insert Google Map]
+Reservations
+Want to book a table? Call us at +237 1234 5678 or use our online reservation system.
+[Insert online reservation link or button]
+</br>
+</br>
+    Not seeing what you want? <a href="{% url 'homepage' %}"><button class="btn">Back to homepage</button></a>
+</body>

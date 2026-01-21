@@ -1,0 +1,33 @@
+{% extends './base.html' %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointments</title>
+</head>
+{% block content %}
+<h3 style="color: red; text-align: center;">Appointment List</h3>
+<table id="appointments">
+    <tr>
+        <th>User</th>
+        <th>Menu</th>n
+        <th>table</th>
+        <th>location</th>
+        <th>appointment_date</th>
+    </tr>
+{% for appointment in appointment_list %}
+    <tr>
+        <td>{{ appointment.customer }}</td>
+        <td>{{ appointment.menu_item }}</td>
+        <td>{{ appointment.table }}</td>
+        <td>{{ appointment.location }}</td>
+        <td>{{ appointment.appointment_date }}</td>
+    </tr>
+{% endfor %}
+</table>
+</br>
+</br>
+
+<a href="{% url 'appointmentcreate' %}"><button>Take An Appointment</button></a>
+{% endblock %}
+</html>

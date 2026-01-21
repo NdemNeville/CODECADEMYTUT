@@ -1,0 +1,101 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+    <link rel="stylesheet" href="{% static 'restaurant/style.css' %}">
+    <a href="{% url 'homepage' %}"><button>Home</button></a>
+
+    <div class="Bar" >
+        <section>
+            <h2>Soft Drinks</h2>
+            <ul class="drinks-list">
+                <li>
+                    <h3>Top</h3>
+                    <img src="{% static 'restaurant/top.jpg' %}" alt="TOP RACINE">
+                </li>
+                <li>
+                    <h3>Vanpur</h3>
+                    <img src="{% static 'restaurant/vanpur-malt.jpg' %}" alt="Malt vanpur">
+                </li>
+                <li>
+                    <h3>Vimto</h3>
+                    <img src="{% static 'restaurant/vimto.png' %}" alt="Top Vimto">
+                </li>
+                <li>
+                    <h3>Orangina</h3>
+                    <img src="{% static 'restaurant/orangina.jpeg' %}" alt="Orangina">
+                </li>
+                <li>
+                    <h3>D'Jino</h3>
+                    <img src="{% static 'restaurant/djino.jpeg' %}" alt="D'Jino">
+                </li>
+                <li>
+                    <h3>Malta</h3>
+                    <img src="{% static 'restaurant/malta.png' %}" alt="Malta Guiness">
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>Beer</h2>
+            <ul class="drinks-list">
+                <li>
+                    <h3>Small Guiness</h3>
+                    <img src="{% static 'restaurant/small guiness.jpg' %}" alt="Small guiness">
+                </li>
+                <li>
+                    <h3>Guiness Smooth</h3>
+                    <img src="{% static 'restaurant/guiness smooth.jpeg' %}" alt="Guiness smooth">
+                </li>
+                <li>
+                    <h3>33 Export</h3>
+                    <img src="{% static 'restaurant/33 export.jpeg' %}" alt="33 Export">
+                </li>
+                <li>
+                    <h3>Castel</h3>
+                    <img src="{% static 'restaurant/castel beer.jpeg' %}" alt="Castel">
+                </li>
+                <li>
+                    <h3>Ice</h3>
+                    <img src="{% static 'restaurant/ice.jpg' %}" alt="Ice">
+                </li>
+            </ul>
+        </section>
+
+        <-- TO DO
+        <section>
+            <h2>Wine</h2>
+            <ul class="drinks-list">
+                <li>
+                    <h3>Small Guiness</h3>
+                    <img src="{% static 'restaurant/small guiness.jpg' %}" alt="Small guiness">
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Whiskey</h2>
+            <ul class="drinks-list">
+                <li>
+                    <h3>Hennessy</h3>
+                    <img src="{% static 'restaurant/hennessy.jpg' %}" alt="Hennessy">
+                </li>
+                <li>
+                    <h3>Jack Daniels</h3>
+                    <img src="{% static 'restaurant/Jack_Daniels.webp' %}" alt="Jack_Daniels">
+                </li>
+                <li>
+                    <h3>Red Label</h3>
+                    <img src="{% static 'restaurant/red_label.webp' %}" alt="Red Label">
+                </li>
+                <li>
+                    <h3>Brands</h3>
+                    <img src="{% static 'restaurant/Brands.jpg' %}" alt="Brands">
+                </li>
+                <li>
+                    <h3>Johny Waker</h3>
+                    <img src="{% static 'restaurant/jonnie_walker.jpg' %}" alt="Jonnie Walker">
+                </li>
+            </ul>
+        </section>
+    </div>
+{% endblock %}

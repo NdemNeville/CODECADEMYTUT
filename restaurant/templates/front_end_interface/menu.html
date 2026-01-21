@@ -1,0 +1,43 @@
+{% extends 'restaurant/base.html' %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <title>Django Delight's</title>
+</head>
+{% block content %}
+<br>
+<a href="{% url 'homepage' %}"><button>Home</button></a>
+    <h2>Menu List</h2>
+    </br>
+
+    <table id="menuitem">
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Price(CFA)</th>
+            <th>Photo</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+
+    {% for menu in object_list %}
+        <tr>
+            <td>{{ menu.title }}</td>
+            <td>{{ menu.description }}</td>
+            <td>{{ menu.price }}</td>
+            <td> {{ menu.photo }} </td>
+
+            <td><a href="{% url 'menu_itemupdate' menu.id %}"><button>Edit</button></a></td>
+            <td><a href="{% url 'menu_itemdelete' menu.id %}"><button>Delete</button></a></td>
+
+        </tr>
+
+    {% endfor %}
+    </table>
+</br>
+<a href="{% url 'menu_itemcreate' %}" title="Add new menu"><button>Add Menu</button></a>
+{% endblock %}
+
+</html>

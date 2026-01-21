@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Order</title>
+</head>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="text" name="customer_name" placeholder="Your Name" required>
+    <input type="text" name="Drinks" placeholder="Choose drinks">
+    <button type="submit">Place Order</button>
+</form>
+</html>

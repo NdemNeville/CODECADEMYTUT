@@ -1,0 +1,15 @@
+
+{% extends 'restaurant/base.html' %}
+{% block content %}
+<a href="{% url 'menulist' %}"><h3>Back</h3></a>
+<h2>Delete Menu</h2>
+<form method="post">
+    <div>
+        {% csrf_token %}
+        <p>Are you sure ou want to delete "{{ object.title }}"?</p>
+        <input type="submit" value="Confirm" />
+        </p>
+    </div>
+</form>
+
+{% endblock %}

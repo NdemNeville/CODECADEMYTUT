@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+{% extends 'restaurant/base.html' %}
+
+{% block content %}
+<a href="{% url 'menulist' %}"><h3>Back</h3></a>
+<h2>Create Menu</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Submit" />
+</form>
+{% endblock %}
+</body>
+</html>

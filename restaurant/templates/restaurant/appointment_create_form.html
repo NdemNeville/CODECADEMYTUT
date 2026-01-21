@@ -1,0 +1,21 @@
+{% extends './base.html' %}
+
+{% block content %}
+<a href="{% url 'appointmentlist' %}"><h3>Back</h3></a>
+    <h3>Book an Appointment</h3>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Create Appointment</button>
+    </form>
+{% if messages %}
+    <ul>
+        {% for message in messages %}
+            <li>{{ message }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+{% endblock %}
+
+</body>
+</html>

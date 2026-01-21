@@ -1,0 +1,33 @@
+{% extends "./base.html" %}
+
+{% block content %}
+<h2>Profits and Revenue</h2>
+<table>
+    <tr>
+        <th>Total Revenue:</th>
+        <td>{{ total_revenue }}</td>
+    </tr>
+    <tr>
+        <th>Total Cost:</th>
+        <td>{{ total_cost }}</td>
+    </tr>
+    <tr>
+        <th>Profit:</th>
+        <td>{{ profit}}</td>
+    </tr>
+</table>
+<h2>Financial Report</h2>
+<table id="finance">
+    <tr>
+        <th>Date</th>
+        <th>Sales</th>
+    </tr>
+
+{% for sale in sales %}
+    <tr>
+        <td>{{ sale.timestamp }}</td>
+        <td>{{ sale.price }}</td>
+    </tr>
+{% endfor %}
+</table>
+{% endblock %}

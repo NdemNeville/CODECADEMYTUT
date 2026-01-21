@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+</head>
+<body style="text-align:center; background-image: url('{% static 'restaurant/Menu.WEBP' %}'); background-size: cover;
+background-position: center; background-repeat: no-repeat;">
+    <h2>Please login!</h2>
+    {% block content %}
+    <form method="post" action="{% url 'login' %}" class="login">
+        {% if error %}
+        <p style="color: red;">{{ error }}</p>
+        {% endif %}
+        <div>
+            {% csrf_token %}
+            <label for="username">Username:</label>
+            <input type="text" name="username" placeholder="username" />
+        <br>
+        <br>
+            <label for="password">Password:</label>
+            <input type="password" name="password" placeholder="password" />
+        <br>
+        <br>
+            <input type="submit" value="Login" />
+        </div>
+    </form>
+    {% endblock %}
+</body>
+</html>
